@@ -36,23 +36,6 @@ I use **Cursor, Claude Code, GitHub Copilot, and Codex** in my daily engineering
 - Delivered enterprise telecom platforms serving **30M+ users**, supporting **13,000+ campaigns**, and handling **120,000+ customer calls daily** across 1,000+ SME clients.
 - Built multi-tenant CRM and automation systems integrating **Twilio, 3CX, HubSpot, and GoHighLevel** for live call tracking, SMS workflows, lead follow-up, and operational synchronization.
 
-## Featured Work
-
-### Catena Logistix
-Enterprise logistics and supply-chain platform featuring real-time shipment tracking, inventory visibility, fleet scheduling, multimodal analytics, carrier automation, Stripe billing, SAP integration, and predictive risk scoring.
-
-### Agentica Med-OPS
-Medical transport operations platform supporting trip intake, dispatch boards, driver workflows, vehicle assignment, GPS tracking, fleet operations, audit trails, billing, and AI-assisted clinical documentation.
-
-### AI-Pharmacist & Signature Pharmacy
-AI-assisted prescription processing and UK-wide pharmacy fulfillment systems integrating GPT workflows, NHS services, TITAN PMR, NHS DM+D, RyftPay, Royal Mail, DPD, DHL, and mobile delivery APIs.
-
-### Fluxa AI
-AI product spanning a **React/Next.js/TypeScript** web application, React Native mobile client, and **Node.js/Express** API with authenticated AI tools, OpenAI integration, credits, billing, persistence, validation, rate limiting, and release workflows.
-
-### Enterprise Telecom Platforms
-Cloud communications, VoIP/PBX, bulk messaging, mobile advertising, campaign analytics, IVR, recording, voicemail, call routing, and self-service management solutions for major telecom and business clients.
-
 ## Engineering Principles
 
 - Own problems from discovery to production
