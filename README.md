@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="Muhammad Hamza — Senior Full-Stack & AI Engineer" />
+  <img width="100%" src="./header.svg" alt="Muhammad Hamza — Senior Full-Stack & AI Engineer" />
 </p>
 
 <p align="center">
@@ -165,5 +165,5 @@ I'm always happy to talk about **full-stack engineering, enterprise SaaS, applie
 </p>
 
 <p align="center">
-  <img width="100%" src="./assets/footer.svg" alt="" />
+  <img width="100%" src="./footer.svg" alt="" />
 </p>
