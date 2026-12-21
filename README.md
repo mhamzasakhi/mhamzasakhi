@@ -1,62 +1,173 @@
-# Hi, I'm Muhammad Hamza
+<!-- ============================== HEADER ============================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F2027,50:203A43,100:2C5364&text=Muhammad%20Hamza&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Senior%20Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Muhammad Hamza — Senior Full-Stack & AI Engineer" />
+</p>
 
-### Senior Full-Stack & AI Engineer | React, TypeScript, Node.js, Python | Enterprise SaaS, Healthcare, Logistics & Telecom
+<p align="center">
+  <a href="https://github.com/mhamzasakhi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=720&lines=7%2B+years+shipping+production+software;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Python;LLM+apps%2C+RAG+%26+AI+agents+in+production;Multi-tenant+SaaS+for+healthcare+%26+logistics;Web+%2B+iOS+%2B+Android%2C+from+idea+to+launch" alt="Typing intro" />
+  </a>
+</p>
 
-I am a **Senior Full-Stack and AI Engineer with 7+ years of experience** designing, building, and shipping production software across **enterprise SaaS, healthcare, logistics and supply chain, telecom, e-commerce, and AI-enabled products**.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mhamzasakhi"><img src="https://img.shields.io/badge/LinkedIn-mhamzasakhi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mhamzasakhi.com"><img src="https://img.shields.io/badge/Portfolio-mhamzasakhi.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:mhamzasakhi@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mhamzasakhi&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-I work across the complete product lifecycle—from ambiguous business requirements and system architecture to frontend development, backend APIs, database design, cloud infrastructure, third-party integrations, testing, deployment, and production support. My core stack is **React, Next.js, TypeScript, Node.js, Express, and NestJS**, supported by strong experience with **Python, PHP/Laravel, AWS, Docker, Kubernetes, SQL, Redis, REST, GraphQL, and WebSockets**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20roles%20%26%20contracts-22C55E?style=flat-square" alt="Open to remote roles" />
+  <img src="https://img.shields.io/badge/Timezone-UTC%2B5%20%E2%80%A2%20US%2FCanada%20overlap-6366F1?style=flat-square" alt="Timezone" />
+  <img src="https://img.shields.io/badge/Based%20in-Lahore%2C%20Pakistan-0EA5E9?style=flat-square" alt="Location" />
+</p>
 
-I use **Cursor, Claude Code, GitHub Copilot, and Codex** in my daily engineering workflow for codebase analysis, rapid prototyping, debugging, refactoring, code review, test generation, documentation, and modernization of unfamiliar or legacy systems.
+---
 
-## What I Build
+## 👋 About me
 
-- **Enterprise SaaS platforms:** Multi-tenant architecture, role-based access control, subscriptions, billing, analytics, and scalable API ecosystems
-- **Applied AI products:** LLM-powered workflows, AI agents, OpenAI API integrations, RAG, intelligent automation, and STT → LLM → TTS pipelines
-- **Healthcare systems:** NHS and PMR integrations, prescription processing, pharmacy fulfillment, medical transport operations, dispatch, fleet tracking, and Patient Care Reports
-- **Logistics and supply chain software:** Shipment tracking, inventory visibility, fleet operations, carrier integrations, predictive risk scoring, and transportation analytics
-- **Telecom and communications platforms:** VoIP/PBX, IVR, call routing, real-time call tracking, SMS automation, and CRM integrations
-- **Cloud-native systems:** AWS infrastructure, Docker, Kubernetes, CI/CD, monitoring, security, resilient background processing, and production operations
+I'm a **Senior Full-Stack & AI Engineer with 7+ years of experience** building production software for companies in the **US, Canada and UK**, across **healthcare, logistics and supply chain, telecom, payments and AI products**.
 
-## Technical Expertise
+I own products **end to end**: turning vague requirements into architecture, then building the backend, web and mobile apps, cloud infrastructure, integrations and tests, and supporting them after launch. My daily workflow is **AI-first**: I use **Claude Code, Cursor, GitHub Copilot and Codex** to explore unfamiliar codebases, prototype, debug, write tests and modernize legacy systems, always with human review.
 
-**Languages:** TypeScript, JavaScript, Python, PHP, SQL, Java  
-**Frontend:** React, Next.js, React Native, HTML5, CSS3, Tailwind CSS, Redux  
-**Backend:** Node.js, Express.js, NestJS, Django, FastAPI, Laravel, REST APIs, GraphQL, WebSockets  
-**AI Engineering:** OpenAI/LLM APIs, AI agents, RAG, prompt engineering, voice AI, STT/LLM/TTS, agentic coding workflows  
-**Databases:** PostgreSQL, MySQL, MongoDB, Redis, SQL Server, Oracle, SQLite, Sequelize, Prisma  
-**Cloud & DevOps:** AWS, GCP, Azure, Docker, Kubernetes, Terraform, CI/CD, GitHub Actions, Jenkins, Linux, NGINX  
-**Testing:** Jest, Cypress, Playwright, Vitest, Mocha  
-**Integrations:** Stripe, RyftPay, Twilio, 3CX, HubSpot, GoHighLevel, NHS UK, NHS DM+D, TITAN PMR, SAP, Shippo, Canada Post, Royal Mail, DPD, and DHL
+```ts
+const hamza = {
+  role: "Senior Full-Stack & AI Engineer",
+  experience: "7+ years",
+  core: ["React", "Next.js", "TypeScript", "Node.js", "Python", "PHP"],
+  ai: ["OpenAI", "Anthropic Claude", "RAG", "AI agents", "Voice AI"],
+  mobile: ["React Native", "Expo", "App Store", "Google Play"],
+  focus: ["Multi-tenant SaaS", "Real-time systems", "Integrations"],
+  motto: "There is no 'not my stack'.",
+};
+```
 
-## Selected Impact
+## 🚀 What I've been shipping lately
 
-- Architected **Catena Logistix**, a multi-tenant supply-chain SaaS platform that grew from approximately 10 pilot clients to **1,000+ active business users**, processed **1M+ shipments at 99.9% uptime**, supported **70%+ revenue growth**, and contributed to a **$2M+ funding round**.
-- Built an AI-powered prescription-processing workflow that achieved **95% drug-mapping accuracy** and reduced processing time by **80%**.
-- Architected **Agentica Med-OPS**, covering medical trip intake, dispatch, driver workflows, GPS fleet tracking, audit trails, billing, role-based dashboards, and AI-assisted Patient Care Reports.
-- Delivered enterprise telecom platforms serving **30M+ users**, supporting **13,000+ campaigns**, and handling **120,000+ customer calls daily** across 1,000+ SME clients.
-- Built multi-tenant CRM and automation systems integrating **Twilio, 3CX, HubSpot, and GoHighLevel** for live call tracking, SMS workflows, lead follow-up, and operational synchronization.
+- 🚑 **Healthcare operations SaaS:** a multi-tenant platform running live patient-transport operations, with a **real-time dispatch command center**, live GPS fleet maps, a self-hosted routing engine, ETAs, off-route alerts, billing and crew scheduling.
+- 🧠 **AI in production:** assistants with **role-based guardrails**, AI recommendations for dispatchers, LLM summarization of clinical reports, **citation-grounded RAG** that says "I don't know" instead of guessing, and **speech → LLM → speech voice agents**.
+- 📋 **Healthcare data standards:** an electronic patient care record built to the **NEMSIS v3.5.1** national EMS standard, with XML generation, schematron validation and background submission workers.
+- 📱 **Mobile apps on the App Store and Google Play:** React Native (Expo) apps with **VoIP calling and push**, Bluetooth push-to-talk radio, live job matching, over-the-air updates and forced-update gates.
+- 💳 **Payments & commerce:** checkout with **Stripe, PayPal, Apple Pay and Google Pay**, webhooks, subscriptions, metered billing and payment-data sync.
+- ☎️ **Telephony & CRM automation:** multi-tenant 3CX → HubSpot integrations, Twilio SMS and voice, and idempotent, retry-safe cron pipelines.
 
-## Engineering Principles
+## 🛠️ What I build
 
-- Own problems from discovery to production
-- Build clean, maintainable, and production-grade software
-- Design for reliability, security, observability, and scale
-- Use AI to accelerate engineering without compromising review or quality
-- Communicate clearly and collaborate across technical and non-technical teams
-- Learn unfamiliar stacks quickly—there is no “not my stack”
+| | Area | What that means |
+|:-:|---|---|
+| 🏢 | **Enterprise SaaS** | Multi-tenancy, RBAC and custom roles, SSO and 2FA, subscriptions, audit trails, analytics |
+| 🤖 | **Applied AI** | LLM features, AI agents and tool use, RAG with pgvector/FAISS, guardrails and evaluation, voice AI |
+| 🏥 | **Healthcare** | Health-service and pharmacy-system integrations, prescription processing, dispatch, clinical documentation |
+| 🚚 | **Logistics** | Shipment tracking, carrier integrations, fleet telematics, routing, predictive risk scoring |
+| 📞 | **Telecom** | VoIP/PBX, IVR, call routing, live call tracking, SMS automation |
+| ☁️ | **Cloud & reliability** | AWS, Docker, Kubernetes, CI/CD, background workers, idempotent processing, monitoring |
 
-## Let's Connect
+## 🧰 Tech stack
 
-- **Portfolio:** [mhamzasakhi.com](https://mhamzasakhi.com)
-- **LinkedIn:** [linkedin.com/in/mhamzasakhi](https://www.linkedin.com/in/mhamzasakhi)
-- **Email:** [mhamzasakhi@gmail.com](mailto:mhamzasakhi@gmail.com)
-- **GitHub:** [github.com/mhamzasakhi](https://github.com/mhamzasakhi)
-- **Phone / WhatsApp:** +92 305 3467695
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,php,react,nextjs,nodejs,express,nestjs,fastapi,django,laravel,tailwind,redux,graphql&perline=15" alt="Languages and frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,prisma,supabase,aws,gcp,azure,docker,kubernetes,terraform,githubactions,nginx&perline=15" alt="Data, cloud and DevOps" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,bitbucket,jest,cypress,vitest,vercel,firebase,androidstudio,vscode&perline=15" alt="Tooling and testing" />
+</p>
 
-I am always interested in discussing **full-stack engineering, enterprise SaaS, applied AI, agentic development, healthcare technology, logistics platforms, cloud architecture, and product engineering**.
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI-API-412991?style=flat-square" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic Claude" />
+  <img src="https://img.shields.io/badge/LangChain-RAG-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/React%20Native-Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="React Native Expo" />
+  <img src="https://img.shields.io/badge/Stripe-Payments-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+  <img src="https://img.shields.io/badge/Twilio-Voice%20%26%20SMS-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio" />
+  <img src="https://img.shields.io/badge/HubSpot-CRM-FF7A59?style=flat-square&logo=hubspot&logoColor=white" alt="HubSpot" />
+  <img src="https://img.shields.io/badge/Playwright-E2E-2EAD33?style=flat-square" alt="Playwright" />
+</p>
 
+<details>
+<summary><b>🤖 My AI-assisted engineering toolbox</b> (click to expand)</summary>
+<br/>
 
-<!---
-mhamzasakhi/mhamzasakhi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+| Tool | How I use it |
+|---|---|
+| **Claude Code** | Agentic refactors, cross-repo debugging, test generation, documentation |
+| **Cursor** | Fast in-editor iteration and codebase Q&A |
+| **GitHub Copilot** | Inline completion and boilerplate |
+| **Codex** | Parallel task delegation and code review |
+
+Every AI-written change still gets reviewed, tested and owned by me.
+</details>
+
+## 📈 Selected impact
+
+<table align="center">
+  <tr>
+    <td align="center"><h3>1M+</h3><sub>shipments processed<br/>at 99.9% uptime</sub></td>
+    <td align="center"><h3>10 → 1,000+</h3><sub>business users on a<br/>logistics SaaS I owned</sub></td>
+    <td align="center"><h3>$2M+</h3><sub>funding round<br/>the platform supported</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><h3>95%</h3><sub>AI drug-mapping accuracy,<br/>80% faster processing</sub></td>
+    <td align="center"><h3>30M+</h3><sub>users reached by telecom<br/>platforms I built on</sub></td>
+    <td align="center"><h3>120K+</h3><sub>calls a day across<br/>1,000+ SME clients</sub></td>
+  </tr>
+</table>
+
+## 🔄 How I deliver
+
+```mermaid
+flowchart LR
+    A[Ambiguous requirement] --> B[Architecture & data model]
+    B --> C[Backend APIs & workers]
+    B --> D[Web & mobile apps]
+    C --> E[Integrations & AI features]
+    D --> E
+    E --> F[Tests & CI/CD]
+    F --> G[Production & support]
+    G -. feedback .-> A
+```
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mhamzasakhi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhamzasakhi&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mhamzasakhi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mhamzasakhi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhamzasakhi/mhamzasakhi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mhamzasakhi/mhamzasakhi/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mhamzasakhi/mhamzasakhi/output/github-snake.svg" />
+  </picture>
+</p>
+
+## 🧭 Engineering principles
+
+- 🎯 Own problems from discovery to production
+- 🧱 Build clean, maintainable, production-grade software
+- 🛡️ Design for reliability, security, observability and scale
+- 🔁 Make every retryable write safe to run twice
+- 🤝 Communicate clearly with technical and non-technical teams
+- ⚡ Use AI to move faster without lowering the bar for review
+
+## 🤝 Let's connect
+
+I'm always happy to talk about **full-stack engineering, enterprise SaaS, applied AI, healthcare and logistics tech, and cloud architecture**.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mhamzasakhi"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mhamzasakhi@gmail.com"><img src="https://img.shields.io/badge/-mhamzasakhi%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mhamzasakhi.com"><img src="https://img.shields.io/badge/-View%20portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2C5364,50:203A43,100:0F2027" alt="" />
+</p>
