@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F2027,50:203A43,100:2C5364&text=Muhammad%20Hamza&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Senior%20Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Muhammad Hamza — Senior Full-Stack & AI Engineer" />
+  <img width="100%" src="./assets/header.svg" alt="Muhammad Hamza — Senior Full-Stack & AI Engineer" />
 </p>
 
 <p align="center">
@@ -138,10 +138,6 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mhamzasakhi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhamzasakhi/mhamzasakhi/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mhamzasakhi/mhamzasakhi/output/github-snake.svg" />
@@ -165,9 +161,9 @@ I'm always happy to talk about **full-stack engineering, enterprise SaaS, applie
 <p align="center">
   <a href="https://www.linkedin.com/in/mhamzasakhi"><img src="https://img.shields.io/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mhamzasakhi@gmail.com"><img src="https://img.shields.io/badge/-mhamzasakhi%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://mhamzasakhi.com"><img src="https://img.shields.io/badge/-View%20portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mhamzasakhi.sakhisoft.com"><img src="https://img.shields.io/badge/-View%20portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2C5364,50:203A43,100:0F2027" alt="" />
+  <img width="100%" src="./assets/footer.svg" alt="" />
 </p>
